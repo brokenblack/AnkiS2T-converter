@@ -1,0 +1,6 @@
+{
+    "groq_api_key": "",
+    "groq_model": "llama-3.3-70b-versatile",
+    "gemini_api_key": "",
+    "gemini_model": "gemini-2.0-flash"
+}

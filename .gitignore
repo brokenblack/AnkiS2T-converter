@@ -1,0 +1,12 @@
+# Anki 自動產生的檔案
+meta.json
+
+# 打包檔
+*.ankiaddon
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
